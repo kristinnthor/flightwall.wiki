@@ -5,7 +5,7 @@ Samsung Frame TV, usable in any browser, installable as a PWA on phones and tabl
 
 **Live app: https://kristinnthor.github.io/flightwall/**
 
-<img width="2526" height="578" alt="image" src="https://github.com/user-attachments/assets/144a62a4-8758-4dd6-9a0c-81c65cb84425" />
+<img width="2400" height="500" alt="image" src="https://github.com/user-attachments/assets/144a62a4-8758-4dd6-9a0c-81c65cb84425" />
 
 
 ## Quick start
